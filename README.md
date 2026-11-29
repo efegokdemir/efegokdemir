@@ -1,6 +1,6 @@
-# Founder of RexCode
+# Founder of RexCode & Give Me Another
 
-Shopify development, commerce software and open-source engineering.
+Building Shopify solutions through RexCode, developing commerce software with Give Me Another, and contributing to open-source projects.
 
 ### Projects
 
@@ -8,7 +8,7 @@ Shopify development, commerce software and open-source engineering.
 Shopify development, migrations and ongoing optimisation.
 
 **[Give Me Another](https://givemeanother.com)**  
-Returns and exchanges software for Shopify merchants.
+Returns, exchanges and order cancellation software for Shopify merchants.
 
 **[Open source](https://github.com/RexCode-Digital)**  
 Developer tooling for the Shopify ecosystem.
