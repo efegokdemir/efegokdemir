@@ -1,6 +1,6 @@
 # Founder of RexCode & Give Me Another
 
-Building Shopify solutions through RexCode, developing commerce software with Give Me Another, and contributing to open-source projects.
+Shopify developer and open-source contributor.
 
 ## Projects
 
@@ -11,8 +11,8 @@ Shopify development, migrations and ongoing optimisation.
 Returns, exchanges and order cancellation software for Shopify merchants.
 
 **[Open source](https://github.com/RexCode-Digital)**  
-Developer tooling for the Shopify ecosystem.
+Independent Shopify developer tools from RexCode, alongside [my upstream contributions](https://github.com/search?q=author%3Aefegokdemir+is%3Apr+is%3Amerged&type=pullrequests).
 
 ---
 
-[Selected work](https://www.rexcode.co.uk/case-studies) · [Merged contributions](https://github.com/search?q=author%3Aefegokdemir+is%3Apr+is%3Amerged&type=pullrequests) · [LinkedIn](https://www.linkedin.com/in/gokdemirefe) · [Contact](mailto:efe@rexcode.co.uk)
+[Selected work](https://www.rexcode.co.uk/case-studies) · [LinkedIn](https://www.linkedin.com/in/gokdemirefe) · [Contact](mailto:efe@rexcode.co.uk)
