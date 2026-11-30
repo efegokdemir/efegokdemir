@@ -2,7 +2,7 @@
 
 Building Shopify solutions through RexCode, developing commerce software with Give Me Another, and contributing to open-source projects.
 
-### Projects
+## Projects
 
 **[RexCode](https://www.rexcode.co.uk)**  
 Shopify development, migrations and ongoing optimisation.
