@@ -15,4 +15,4 @@ Independent Shopify developer tools from RexCode, alongside [my upstream contrib
 
 ---
 
-[Selected work](https://www.rexcode.co.uk/case-studies) · [LinkedIn](https://www.linkedin.com/in/gokdemirefe) · [Contact](mailto:efe@rexcode.co.uk)
+[LinkedIn](https://www.linkedin.com/in/gokdemirefe) · [Contact](mailto:efe@rexcode.co.uk)
