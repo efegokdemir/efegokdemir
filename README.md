@@ -10,7 +10,6 @@ Shopify development, migrations and ongoing optimisation.
 ### [Give Me Another](https://givemeanother.com)
 Returns, exchanges and order cancellation software for Shopify merchants.
 
-Explore the [Give Me Another source code](https://github.com/RexCode-Digital/givemeanother).
 
 ## Open source
 
